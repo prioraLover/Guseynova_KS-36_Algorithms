@@ -1,0 +1,1 @@
+# Guseynova_KS-36_Algorithms
